@@ -8,7 +8,7 @@ Estudo na UFABC e faço programas para resolver o que me incomoda. Procuro o pri
 
 ### [YAHCW](https://github.com/arthurMPBBY/YAHCW)
 
-Encoste o mouse no canto da tela e o Windows mostra tudo de uma vez: janelas abertas, brilho do monitor e saída de som. Feito em C#, com uma reescrita em [Blood](https://github.com/arthurMPBBY/YAHCW/tree/blood) em andamento.
+Encoste o mouse no canto da tela e o Windows mostra tudo de uma vez: janelas abertas, brilho do monitor e saída de som. Feito em [Blood](https://github.com/anomalyco/blood), com [download pronto](https://github.com/arthurMPBBY/YAHCW/releases/latest).
 
 ### [Cota Aberta](https://github.com/arthurMPBBY/cota-aberta)
 
