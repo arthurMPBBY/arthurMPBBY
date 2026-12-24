@@ -14,9 +14,14 @@ Encoste o mouse no canto da tela e o Windows mostra tudo de uma vez: janelas abe
 
 Analisa fundos de investimento a partir dos informes da CVM: rentabilidade, patrimônio, captações e resgates, sempre mostrando onde faltam dados. Python, SQLite e Streamlit.
 
+### [Sua inflação](https://github.com/arthurMPBBY/sua-inflacao)
+
+Compara os gastos de uma pessoa com o IPCA e mostra qual grupo mais afastou o resultado da média do país. Baixa os dados do IBGE, confere e calcula com SQL. Python e SQLite.
+
 ## Protótipos
 
-Rodam direto no portfólio, com dados simulados.
+Rodam direto no portfólio.
 
+- **[Sorte ou estratégia](https://arthurmpbby.github.io/#sorte):** testa uma regra de compra de dólar contra o acaso e o CDI, com dados do Banco Central.
 - **[Livro de ofertas](https://arthurmpbby.github.io/#livro):** o mecanismo que casa compra e venda numa bolsa. Dá para mandar ordens e ver quem elas encontram.
 - **[Mil futuros](https://arthurmpbby.github.io/#futuros):** sorteia mil caminhos para o mesmo investimento e mostra o tamanho da incerteza.
