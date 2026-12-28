@@ -10,6 +10,8 @@ Estudo na UFABC e faço programas para resolver o que me incomoda. Procuro o pri
 
 Encoste o mouse no canto da tela e o Windows mostra tudo de uma vez: janelas abertas, brilho do monitor e saída de som. Feito em [Blood](https://github.com/anomalyco/blood), com [download pronto](https://github.com/arthurMPBBY/YAHCW/releases/latest).
 
+<a href="https://github.com/arthurMPBBY/YAHCW"><img src="https://raw.githubusercontent.com/arthurMPBBY/YAHCW/HEAD/docs/demo.gif" width="100%" alt="O YAHCW aberto: as janelas do Windows aparecem lado a lado na tela." /></a>
+
 ### [Cota Aberta](https://github.com/arthurMPBBY/cota-aberta)
 
 Analisa fundos de investimento a partir dos informes da CVM: rentabilidade, patrimônio, captações e resgates, sempre mostrando onde faltam dados. Python, SQLite e Streamlit.
@@ -18,9 +20,13 @@ Analisa fundos de investimento a partir dos informes da CVM: rentabilidade, patr
 
 Compara os gastos de uma pessoa com o IPCA e mostra qual grupo mais afastou o resultado da média do país. Baixa os dados do IBGE, confere e calcula com SQL. Python e SQLite.
 
+<a href="https://github.com/arthurMPBBY/sua-inflacao"><img src="https://raw.githubusercontent.com/arthurMPBBY/sua-inflacao/HEAD/grafico.png" width="100%" alt="Gráfico de barras: em 12 meses a cesta subiu 5,05% e a média do país, 4,80%. Comida e transporte puxaram para cima; casa e contas, para baixo." /></a>
+
 ## Código aberto
 
-Correções em projetos de outras pessoas, feitas com o Claude Code. Cada fio de luz é um PR aceito, e o desenho se refaz sozinho quando entra mais um.
+Correções em projetos de outras pessoas, feitas com o Claude Code. O maior deles é o [ZapFast](https://github.com/crmne/zapfast), onde o dono pôs as duas correções direto na `main`.
+
+Cada fio de luz é um PR aceito, e o desenho se refaz sozinho quando entra mais um.
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/olho-celular.svg" />
@@ -29,19 +35,28 @@ Correções em projetos de outras pessoas, feitas com o Claude Code. Cada fio de
 
 <!-- prs:inicio -->
 <details>
-<summary>Ver os 13 PRs aceitos</summary>
+<summary>Ver os 22 PRs aceitos</summary>
 
+- **[zapfast](https://github.com/crmne/zapfast/pull/1761):** não abre mais janela preta no Windows
+- **[zapfast](https://github.com/crmne/zapfast/pull/1762):** mantém a extensão ao renomear um anexo
 - **[cifuse](https://github.com/brunnojob/cifuse/pull/103):** agrupa erros do GCC, do Clang e do linker
+- **[genhttp](https://github.com/genhttp/genhttp/pull/1037):** pastas de mesmo nome já não se escondem
 - **[SocketSweep](https://github.com/VishnuSrivatsava/SocketSweep/pull/335):** funciona mesmo sem acesso ao localStorage
 - **[bloodify](https://github.com/awesamarth/bloodify/pull/2):** o aleatório não perde mais parte da fila
 - **[DoHabit](https://github.com/iNikAnn/DoHabit/pull/68):** tenta de novo quando a sincronização falha
 - **[Grid-Extreme-Risk-Toolkit-GERT](https://github.com/DresdenGman/Grid-Extreme-Risk-Toolkit-GERT-/pull/78):** estimativa que ainda não existe vira nula
 - **[OpenNewsGrid](https://github.com/Aaqibhafeezkhan/OpenNewsGrid/pull/95):** trata datas de publicação inválidas
+- **[cereja](https://github.com/cereja-project/cereja/pull/378):** fix(http): return the pool slot when discard is interrupted
+- **[koda](https://github.com/lijunzh/koda/pull/2411):** aceita arquivos com espaço no nome
 - **[obyflow](https://github.com/Obyflow/obyflow/pull/239):** o servidor MCP só lê o banco
 - **[obyflow](https://github.com/Obyflow/obyflow/pull/241):** só grava o incidente quando foi pedido
 - **[hunch](https://github.com/lijunzh/hunch/pull/523):** extras de uma temporada não viram episódios
+- **[stem-splitter](https://github.com/hmcelik/stem-splitter/pull/56):** cada música guarda a própria mixagem
+- **[uniskin](https://github.com/Munawarhussain729/uniskin/pull/259):** entende mais formatos de versão do Tailwind
+- **[KOMPAS-GCS](https://github.com/vishwagw/KOMPAS-GCS/pull/58):** pergunta e pousa o drone antes de fechar
 - **[slop-check](https://github.com/tisankanj/slop-check/pull/527):** entende textos do TOML e heredocs
 - **[snapvault](https://github.com/bilalfarukozdemir/snapvault/pull/101):** texto puro mantém as quebras de linha
+- **[uztraffic](https://github.com/behruzbuilds/uztraffic/pull/91):** o GPS esquece a posição antiga ao parar
 - **[tabularis-cockroachdb-plugin](https://github.com/TabularisDB/tabularis-cockroachdb-plugin/pull/210):** recusa número grande demais para FLOAT8
 - **[certops](https://github.com/mchittineni/certops/pull/104):** aceita nomes de domínio com aspas
 

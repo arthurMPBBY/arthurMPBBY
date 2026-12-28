@@ -4,6 +4,11 @@ import { readFileSync, writeFileSync } from 'node:fs';
 
 const LOGIN = 'arthurMPBBY';
 const MAX_LINHAS = 12;
+// Aceitos sem o botão de merge: o dono pôs o commit direto na main e o PR não consta como aceito.
+const DIRETO_NA_MAIN = [
+  ['crmne', 'zapfast', 1761], // f745e95
+  ['crmne', 'zapfast', 1762], // 98c33ac
+];
 const aqui = (nome) => new URL(nome, import.meta.url);
 const descricoes = JSON.parse(readFileSync(aqui('descricoes.json'), 'utf8'));
 
@@ -15,19 +20,33 @@ async function buscar() {
       nodes { ... on PullRequest { number title url mergedAt repository { nameWithOwner name stargazerCount isPrivate } } }
     }
   }`;
-  const prs = [];
-  let depois = null;
-  do {
+  const chamar = async (query, variables) => {
     const resposta = await fetch('https://api.github.com/graphql', {
       method: 'POST',
       headers: { authorization: `bearer ${process.env.GITHUB_TOKEN}`, 'content-type': 'application/json' },
-      body: JSON.stringify({ query, variables: { q: `is:pr is:merged is:public author:${LOGIN} -user:${LOGIN}`, depois } }),
+      body: JSON.stringify({ query, variables }),
     });
     const corpo = await resposta.json();
     if (!resposta.ok || corpo.errors) throw new Error(JSON.stringify(corpo.errors ?? corpo));
-    prs.push(...corpo.data.search.nodes.filter((pr) => pr.repository && !pr.repository.isPrivate));
-    depois = corpo.data.search.pageInfo.hasNextPage ? corpo.data.search.pageInfo.endCursor : null;
+    return corpo.data;
+  };
+  const prs = [];
+  let depois = null;
+  do {
+    const { search } = await chamar(query, { q: `is:pr is:merged is:public author:${LOGIN} -user:${LOGIN}`, depois });
+    prs.push(...search.nodes.filter((pr) => pr.repository && !pr.repository.isPrivate));
+    depois = search.pageInfo.hasNextPage ? search.pageInfo.endCursor : null;
   } while (depois);
+  for (const [dono, nome, numero] of DIRETO_NA_MAIN) {
+    const { repository } = await chamar(
+      `query($dono: String!, $nome: String!, $numero: Int!) {
+        repository(owner: $dono, name: $nome) { pullRequest(number: $numero) { number title url mergedAt repository { nameWithOwner name stargazerCount isPrivate } } }
+      }`,
+      { dono, nome, numero },
+    );
+    const pr = repository.pullRequest;
+    if (!prs.some((outro) => outro.url === pr.url)) prs.push(pr);
+  }
   return prs;
 }
 
@@ -45,6 +64,11 @@ function agrupar(prs) {
 // ---------- desenho ----------
 const xml = (s) => s.replace(/[\u0000-\u001f]/g, ' ').replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 const curto = (s, n) => ([...s].length > n ? `${[...s].slice(0, n - 1).join('').trimEnd()}…` : s);
+// Arredonda para baixo, para o desenho não mudar a cada estrela nova.
+const estrelas = (n) => {
+  if (n >= 1000) return `${(Math.floor(n / 100) / 10).toLocaleString('pt-BR')} mil estrelas`;
+  return n >= 100 ? `mais de ${Math.floor(n / 100) * 100} estrelas` : '';
+};
 const n1 = (v) => Number(v.toFixed(1));
 const TAU = Math.PI * 2;
 
@@ -108,8 +132,9 @@ function desenhar(projetos, { largura, altura, cx, cy, R, linhaY, passo, textoX,
       luzes += `<path d="${d}" pathLength="100" style="animation-duration:${n1(5 + ((k * 1.7) % 3.4))}s;animation-delay:-${n1((k * 2.3) % 8)}s"/>`;
       k++;
     });
+    const fama = estrelas(p.estrelas);
     const mais = p.prs.length > 1 ? ` (+${p.prs.length - 1})` : '';
-    textos += `<circle cx="${textoX - 12}" cy="${y}" r="3" fill="#eba25a"/><text x="${textoX}" y="${y - 2}" class="nome">${xml(curto(p.nome, 34))}</text><text x="${textoX}" y="${y + 15}" class="fez">${xml(curto(p.prs[0].texto, limite - mais.length) + mais)}</text>`;
+    textos += `<circle cx="${textoX - 12}" cy="${y}" r="3" fill="#eba25a"/><text x="${textoX}" y="${y - 2}" class="nome">${xml(curto(p.nome, 34))}${fama ? `<tspan dx="8" class="fama">${fama}</tspan>` : ''}</text><text x="${textoX}" y="${y + 15}" class="fez">${xml(curto(p.prs[0].texto, limite - mais.length) + mais)}</text>`;
   });
   if (resto > 0) textos += `<text x="${textoX}" y="${linhaY + visiveis.length * passo}" class="fez">e mais ${resto} ${resto === 1 ? 'projeto' : 'projetos'}</text>`;
   const fonte = (peso) => readFileSync(aqui(`mona-sans-latin-${peso}-normal.woff2`)).toString('base64');
@@ -125,6 +150,7 @@ function desenhar(projetos, { largura, altura, cx, cy, R, linhaY, passo, textoX,
 text{font-family:Mona,system-ui,sans-serif}
 .nome{font-size:${corNome}px;font-weight:700;fill:#eceee8}
 .fez{font-size:${corTexto}px;fill:#a4ada8}
+.fama{font-size:${corTexto - 1}px;font-weight:400;fill:#eba25a}
 .vai{transform-origin:${cx}px ${cy}px;animation:vai 9s ease-in-out infinite alternate}
 .b{animation-duration:13s;animation-direction:alternate-reverse}.c{animation-duration:11s}
 @keyframes vai{from{transform:rotate(-2.2deg)}to{transform:rotate(2.2deg)}}
