@@ -35,7 +35,7 @@ Cada fio de luz é um PR aceito, e o desenho se refaz sozinho quando entra mais 
 
 <!-- prs:inicio -->
 <details>
-<summary>Ver os 22 PRs aceitos</summary>
+<summary>Ver os 24 PRs aceitos</summary>
 
 - **[zapfast](https://github.com/crmne/zapfast/pull/1761):** não abre mais janela preta no Windows
 - **[zapfast](https://github.com/crmne/zapfast/pull/1762):** mantém a extensão ao renomear um anexo
@@ -53,12 +53,14 @@ Cada fio de luz é um PR aceito, e o desenho se refaz sozinho quando entra mais 
 - **[hunch](https://github.com/lijunzh/hunch/pull/523):** extras de uma temporada não viram episódios
 - **[stem-splitter](https://github.com/hmcelik/stem-splitter/pull/56):** cada música guarda a própria mixagem
 - **[uniskin](https://github.com/Munawarhussain729/uniskin/pull/259):** entende mais formatos de versão do Tailwind
+- **[uniskin](https://github.com/Munawarhussain729/uniskin/pull/282):** acha o componente pelo nome de qualquer parte
 - **[KOMPAS-GCS](https://github.com/vishwagw/KOMPAS-GCS/pull/58):** pergunta e pousa o drone antes de fechar
 - **[slop-check](https://github.com/tisankanj/slop-check/pull/527):** entende textos do TOML e heredocs
 - **[snapvault](https://github.com/bilalfarukozdemir/snapvault/pull/101):** texto puro mantém as quebras de linha
 - **[uztraffic](https://github.com/behruzbuilds/uztraffic/pull/91):** o GPS esquece a posição antiga ao parar
 - **[tabularis-cockroachdb-plugin](https://github.com/TabularisDB/tabularis-cockroachdb-plugin/pull/210):** recusa número grande demais para FLOAT8
 - **[certops](https://github.com/mchittineni/certops/pull/104):** aceita nomes de domínio com aspas
+- **[redgreen](https://github.com/Munawarhussain729/redgreen/pull/85):** passa as opções de TLS do Docker adiante
 
 </details>
 <!-- prs:fim -->
