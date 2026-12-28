@@ -20,7 +20,7 @@ Analisa fundos de investimento a partir dos informes da CVM: rentabilidade, patr
 
 Compara os gastos de uma pessoa com o IPCA e mostra qual grupo mais afastou o resultado da média do país. Baixa os dados do IBGE, confere e calcula com SQL. Python e SQLite.
 
-<a href="https://github.com/arthurMPBBY/sua-inflacao"><img src="https://raw.githubusercontent.com/arthurMPBBY/sua-inflacao/HEAD/grafico.png" width="100%" alt="Gráfico de barras: em 12 meses a cesta subiu 5,05% e a média do país, 4,80%. Comida e transporte puxaram para cima; casa e contas, para baixo." /></a>
+<a href="https://github.com/arthurMPBBY/sua-inflacao"><img src="https://raw.githubusercontent.com/arthurMPBBY/sua-inflacao/HEAD/grafico.png" width="60%" alt="Gráfico de barras: em 12 meses a cesta subiu 5,05% e a média do país, 4,80%. Comida e transporte puxaram para cima; casa e contas, para baixo." /></a>
 
 ## Código aberto
 
@@ -46,7 +46,7 @@ Cada fio de luz é um PR aceito, e o desenho se refaz sozinho quando entra mais 
 - **[DoHabit](https://github.com/iNikAnn/DoHabit/pull/68):** tenta de novo quando a sincronização falha
 - **[Grid-Extreme-Risk-Toolkit-GERT](https://github.com/DresdenGman/Grid-Extreme-Risk-Toolkit-GERT-/pull/78):** estimativa que ainda não existe vira nula
 - **[OpenNewsGrid](https://github.com/Aaqibhafeezkhan/OpenNewsGrid/pull/95):** trata datas de publicação inválidas
-- **[cereja](https://github.com/cereja-project/cereja/pull/378):** fix(http): return the pool slot when discard is interrupted
+- **[cereja](https://github.com/cereja-project/cereja/pull/378):** devolve a vaga quando o descarte falha
 - **[koda](https://github.com/lijunzh/koda/pull/2411):** aceita arquivos com espaço no nome
 - **[obyflow](https://github.com/Obyflow/obyflow/pull/239):** o servidor MCP só lê o banco
 - **[obyflow](https://github.com/Obyflow/obyflow/pull/241):** só grava o incidente quando foi pedido
