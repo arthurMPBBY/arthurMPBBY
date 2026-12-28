@@ -1,0 +1,26 @@
+name: Olho
+
+on:
+  schedule:
+    - cron: '17 9 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  desenhar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: node olho/gerar.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Publica só se algo mudou
+        run: |
+          git add README.md assets
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Atualiza os PRs aceitos'
+          git push

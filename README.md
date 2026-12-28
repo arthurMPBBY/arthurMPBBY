@@ -18,6 +18,36 @@ Analisa fundos de investimento a partir dos informes da CVM: rentabilidade, patr
 
 Compara os gastos de uma pessoa com o IPCA e mostra qual grupo mais afastou o resultado da média do país. Baixa os dados do IBGE, confere e calcula com SQL. Python e SQLite.
 
+## Código aberto
+
+Correções em projetos de outras pessoas, feitas com o Claude Code. Cada fio de luz é um PR aceito, e o desenho se refaz sozinho quando entra mais um.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/olho-celular.svg" />
+  <img src="assets/olho.svg" width="100%" alt="Um olho feito de fios. De cada projeto que aceitou um PR sai um fio de luz até a pupila. A lista completa vem logo abaixo." />
+</picture>
+
+<!-- prs:inicio -->
+<details>
+<summary>Ver os 13 PRs aceitos</summary>
+
+- **[cifuse](https://github.com/brunnojob/cifuse/pull/103):** agrupa erros do GCC, do Clang e do linker
+- **[SocketSweep](https://github.com/VishnuSrivatsava/SocketSweep/pull/335):** funciona mesmo sem acesso ao localStorage
+- **[bloodify](https://github.com/awesamarth/bloodify/pull/2):** o aleatório não perde mais parte da fila
+- **[DoHabit](https://github.com/iNikAnn/DoHabit/pull/68):** tenta de novo quando a sincronização falha
+- **[Grid-Extreme-Risk-Toolkit-GERT](https://github.com/DresdenGman/Grid-Extreme-Risk-Toolkit-GERT-/pull/78):** estimativa que ainda não existe vira nula
+- **[OpenNewsGrid](https://github.com/Aaqibhafeezkhan/OpenNewsGrid/pull/95):** trata datas de publicação inválidas
+- **[obyflow](https://github.com/Obyflow/obyflow/pull/239):** o servidor MCP só lê o banco
+- **[obyflow](https://github.com/Obyflow/obyflow/pull/241):** só grava o incidente quando foi pedido
+- **[hunch](https://github.com/lijunzh/hunch/pull/523):** extras de uma temporada não viram episódios
+- **[slop-check](https://github.com/tisankanj/slop-check/pull/527):** entende textos do TOML e heredocs
+- **[snapvault](https://github.com/bilalfarukozdemir/snapvault/pull/101):** texto puro mantém as quebras de linha
+- **[tabularis-cockroachdb-plugin](https://github.com/TabularisDB/tabularis-cockroachdb-plugin/pull/210):** recusa número grande demais para FLOAT8
+- **[certops](https://github.com/mchittineni/certops/pull/104):** aceita nomes de domínio com aspas
+
+</details>
+<!-- prs:fim -->
+
 ## Protótipos
 
 Rodam direto no portfólio.

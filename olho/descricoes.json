@@ -1,0 +1,15 @@
+{
+  "brunnojob/cifuse#103": "agrupa erros do GCC, do Clang e do linker",
+  "VishnuSrivatsava/SocketSweep#335": "funciona mesmo sem acesso ao localStorage",
+  "awesamarth/bloodify#2": "o aleatório não perde mais parte da fila",
+  "iNikAnn/DoHabit#68": "tenta de novo quando a sincronização falha",
+  "DresdenGman/Grid-Extreme-Risk-Toolkit-GERT-#78": "estimativa que ainda não existe vira nula",
+  "Aaqibhafeezkhan/OpenNewsGrid#95": "trata datas de publicação inválidas",
+  "Obyflow/obyflow#239": "o servidor MCP só lê o banco",
+  "Obyflow/obyflow#241": "só grava o incidente quando foi pedido",
+  "lijunzh/hunch#523": "extras de uma temporada não viram episódios",
+  "tisankanj/slop-check#527": "entende textos do TOML e heredocs",
+  "bilalfarukozdemir/snapvault#101": "texto puro mantém as quebras de linha",
+  "TabularisDB/tabularis-cockroachdb-plugin#210": "recusa número grande demais para FLOAT8",
+  "mchittineni/certops#104": "aceita nomes de domínio com aspas"
+}
