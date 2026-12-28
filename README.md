@@ -35,7 +35,7 @@ Cada fio de luz é um PR aceito, e o desenho se refaz sozinho quando entra mais 
 
 <!-- prs:inicio -->
 <details>
-<summary>Ver os 26 PRs aceitos</summary>
+<summary>Ver os 27 PRs aceitos</summary>
 
 - **[zapfast](https://github.com/crmne/zapfast/pull/1761):** não abre mais janela preta no Windows
 - **[zapfast](https://github.com/crmne/zapfast/pull/1762):** mantém a extensão ao renomear um anexo
@@ -48,6 +48,7 @@ Cada fio de luz é um PR aceito, e o desenho se refaz sozinho quando entra mais 
 - **[OpenNewsGrid](https://github.com/Aaqibhafeezkhan/OpenNewsGrid/pull/95):** trata datas de publicação inválidas
 - **[cereja](https://github.com/cereja-project/cereja/pull/378):** devolve a vaga quando o descarte falha
 - **[koda](https://github.com/lijunzh/koda/pull/2411):** aceita arquivos com espaço no nome
+- **[koda](https://github.com/lijunzh/koda/pull/2415):** tenta de novo quando um site dá erro
 - **[obyflow](https://github.com/Obyflow/obyflow/pull/239):** o servidor MCP só lê o banco
 - **[obyflow](https://github.com/Obyflow/obyflow/pull/241):** só grava o incidente quando foi pedido
 - **[hunch](https://github.com/lijunzh/hunch/pull/523):** extras de uma temporada não viram episódios
@@ -61,8 +62,8 @@ Cada fio de luz é um PR aceito, e o desenho se refaz sozinho quando entra mais 
 - **[uztraffic](https://github.com/behruzbuilds/uztraffic/pull/91):** o GPS esquece a posição antiga ao parar
 - **[uztraffic](https://github.com/behruzbuilds/uztraffic/pull/92):** fix(api): server eski Windows kod sahifasida ham ishga tushadi
 - **[tabularis-cockroachdb-plugin](https://github.com/TabularisDB/tabularis-cockroachdb-plugin/pull/210):** recusa número grande demais para FLOAT8
-- **[certops](https://github.com/mchittineni/certops/pull/104):** aceita nomes de domínio com aspas
 - **[redgreen](https://github.com/Munawarhussain729/redgreen/pull/85):** passa as opções de TLS do Docker adiante
+- **[certops](https://github.com/mchittineni/certops/pull/104):** aceita nomes de domínio com aspas
 
 </details>
 <!-- prs:fim -->
