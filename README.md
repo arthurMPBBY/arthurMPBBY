@@ -35,16 +35,18 @@ Cada fio de luz é um PR aceito, e o desenho se refaz sozinho quando entra mais 
 
 <!-- prs:inicio -->
 <details>
-<summary>Ver os 31 PRs aceitos</summary>
+<summary>Ver os 33 PRs aceitos</summary>
 
 - **[zapfast](https://github.com/crmne/zapfast/pull/1761):** não abre mais janela preta no Windows
 - **[zapfast](https://github.com/crmne/zapfast/pull/1762):** mantém a extensão ao renomear um anexo
+- **[Serein](https://github.com/ViceVerse-cz/Serein/pull/1692):** mídia escondida não muda mais o cursor
 - **[cifuse](https://github.com/brunnojob/cifuse/pull/103):** agrupa erros do GCC, do Clang e do linker
 - **[diff-diff](https://github.com/igerber/diff-diff/pull/1328):** fix(wooldridge): few events in the logit fit only warn
 - **[genhttp](https://github.com/genhttp/genhttp/pull/1037):** pastas de mesmo nome já não se escondem
 - **[office-engine](https://github.com/p10node/office-engine/pull/962):** PPTX: deleting, moving or duplicating a slide waits for the text typed before it
 - **[SocketSweep](https://github.com/VishnuSrivatsava/SocketSweep/pull/335):** funciona mesmo sem acesso ao localStorage
 - **[bloodify](https://github.com/awesamarth/bloodify/pull/2):** o aleatório não perde mais parte da fila
+- **[nevi](https://github.com/anthonyamaro15/nevi/pull/585):** a dica só aparece na palavra certa
 - **[DoHabit](https://github.com/iNikAnn/DoHabit/pull/68):** tenta de novo quando a sincronização falha
 - **[speasy](https://github.com/SciQLop/speasy/pull/471):** recusa expressões inválidas logo na criação
 - **[fastapi-agent-blueprint](https://github.com/Mr-DooSun/fastapi-agent-blueprint/pull/576):** fix(ai-usage): retry a usage insert that MySQL ends as a deadlock (&#35;557)
