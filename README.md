@@ -35,11 +35,12 @@ Cada fio de luz é um PR aceito, e o desenho se refaz sozinho quando entra mais 
 
 <!-- prs:inicio -->
 <details>
-<summary>Ver os 29 PRs aceitos</summary>
+<summary>Ver os 30 PRs aceitos</summary>
 
 - **[zapfast](https://github.com/crmne/zapfast/pull/1761):** não abre mais janela preta no Windows
 - **[zapfast](https://github.com/crmne/zapfast/pull/1762):** mantém a extensão ao renomear um anexo
 - **[cifuse](https://github.com/brunnojob/cifuse/pull/103):** agrupa erros do GCC, do Clang e do linker
+- **[diff-diff](https://github.com/igerber/diff-diff/pull/1328):** fix(wooldridge): few events in the logit fit only warn
 - **[genhttp](https://github.com/genhttp/genhttp/pull/1037):** pastas de mesmo nome já não se escondem
 - **[SocketSweep](https://github.com/VishnuSrivatsava/SocketSweep/pull/335):** funciona mesmo sem acesso ao localStorage
 - **[office-engine](https://github.com/p10node/office-engine/pull/962):** PPTX: deleting, moving or duplicating a slide waits for the text typed before it
