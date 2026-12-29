@@ -35,7 +35,7 @@ Cada fio de luz é um PR aceito, e o desenho se refaz sozinho quando entra mais 
 
 <!-- prs:inicio -->
 <details>
-<summary>Ver os 28 PRs aceitos</summary>
+<summary>Ver os 29 PRs aceitos</summary>
 
 - **[zapfast](https://github.com/crmne/zapfast/pull/1761):** não abre mais janela preta no Windows
 - **[zapfast](https://github.com/crmne/zapfast/pull/1762):** mantém a extensão ao renomear um anexo
@@ -45,6 +45,7 @@ Cada fio de luz é um PR aceito, e o desenho se refaz sozinho quando entra mais 
 - **[office-engine](https://github.com/p10node/office-engine/pull/962):** PPTX: deleting, moving or duplicating a slide waits for the text typed before it
 - **[bloodify](https://github.com/awesamarth/bloodify/pull/2):** o aleatório não perde mais parte da fila
 - **[DoHabit](https://github.com/iNikAnn/DoHabit/pull/68):** tenta de novo quando a sincronização falha
+- **[fastapi-agent-blueprint](https://github.com/Mr-DooSun/fastapi-agent-blueprint/pull/576):** fix(ai-usage): retry a usage insert that MySQL ends as a deadlock (&#35;557)
 - **[Grid-Extreme-Risk-Toolkit-GERT](https://github.com/DresdenGman/Grid-Extreme-Risk-Toolkit-GERT-/pull/78):** estimativa que ainda não existe vira nula
 - **[OpenNewsGrid](https://github.com/Aaqibhafeezkhan/OpenNewsGrid/pull/95):** trata datas de publicação inválidas
 - **[cereja](https://github.com/cereja-project/cereja/pull/378):** devolve a vaga quando o descarte falha
