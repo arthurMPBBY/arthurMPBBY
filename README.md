@@ -35,7 +35,7 @@ Cada fio de luz é um PR aceito, e o desenho se refaz sozinho quando entra mais 
 
 <!-- prs:inicio -->
 <details>
-<summary>Ver os 42 PRs aceitos</summary>
+<summary>Ver os 45 PRs aceitos</summary>
 
 - **[zapfast](https://github.com/crmne/zapfast/pull/1761):** não abre mais janela preta no Windows
 - **[zapfast](https://github.com/crmne/zapfast/pull/1762):** mantém a extensão ao renomear um anexo
@@ -43,12 +43,12 @@ Cada fio de luz é um PR aceito, e o desenho se refaz sozinho quando entra mais 
 - **[Serein](https://github.com/ViceVerse-cz/Serein/pull/1692):** mídia escondida não muda mais o cursor
 - **[cifuse](https://github.com/brunnojob/cifuse/pull/103):** agrupa erros do GCC, do Clang e do linker
 - **[diff-diff](https://github.com/igerber/diff-diff/pull/1328):** poucos eventos só geram um aviso
+- **[bloodify](https://github.com/awesamarth/bloodify/pull/2):** o aleatório não perde mais parte da fila
 - **[genhttp](https://github.com/genhttp/genhttp/pull/1037):** pastas de mesmo nome não se escondem
 - **[genhttp](https://github.com/genhttp/genhttp/pull/1038):** aceita GET que avisa que não traz corpo
 - **[genhttp](https://github.com/genhttp/genhttp/pull/1039):** serviços funcionam em apps Native AOT
-- **[bloodify](https://github.com/awesamarth/bloodify/pull/2):** o aleatório não perde mais parte da fila
-- **[outl](https://github.com/outlmd/outl/pull/777):** atalhos funcionam em teclados não latinos
 - **[office-engine](https://github.com/p10node/office-engine/pull/962):** mexer nos slides não troca mais o texto
+- **[outl](https://github.com/outlmd/outl/pull/777):** atalhos funcionam em teclados não latinos
 - **[SocketSweep](https://github.com/VishnuSrivatsava/SocketSweep/pull/335):** funciona sem acesso ao localStorage
 - **[SocketSweep](https://github.com/VishnuSrivatsava/SocketSweep/pull/341):** esconde o Salvar onde ele não funciona
 - **[nevi](https://github.com/anthonyamaro15/nevi/pull/585):** a dica só aparece na palavra certa
@@ -61,6 +61,8 @@ Cada fio de luz é um PR aceito, e o desenho se refaz sozinho quando entra mais 
 - **[Grid-Extreme-Risk-Toolkit-GERT](https://github.com/DresdenGman/Grid-Extreme-Risk-Toolkit-GERT-/pull/78):** estimativa que ainda não existe vira nula
 - **[OpenNewsGrid](https://github.com/Aaqibhafeezkhan/OpenNewsGrid/pull/95):** trata datas de publicação inválidas
 - **[cereja](https://github.com/cereja-project/cereja/pull/378):** devolve a vaga quando o descarte falha
+- **[marmota](https://github.com/B3ella/marmota/pull/201):** copiar seção mantém texto igual ao título
+- **[kusto-cli](https://github.com/DamianEdwards/kusto-cli/pull/135):** Send usage telemetry when OTEL&#95;SDK&#95;DISABLED is set
 - **[koda](https://github.com/lijunzh/koda/pull/2411):** aceita arquivos com espaço no nome
 - **[koda](https://github.com/lijunzh/koda/pull/2415):** tenta de novo quando um site dá erro
 - **[obyflow](https://github.com/Obyflow/obyflow/pull/239):** o servidor MCP só lê o banco
@@ -68,16 +70,17 @@ Cada fio de luz é um PR aceito, e o desenho se refaz sozinho quando entra mais 
 - **[hunch](https://github.com/lijunzh/hunch/pull/523):** extras de uma temporada não viram episódios
 - **[stem-splitter](https://github.com/hmcelik/stem-splitter/pull/56):** cada música guarda a própria mixagem
 - **[stem-splitter](https://github.com/hmcelik/stem-splitter/pull/58):** acha as músicas dentro das subpastas
-- **[uniskin](https://github.com/Munawarhussain729/uniskin/pull/259):** entende mais formatos de versão do Tailwind
-- **[uniskin](https://github.com/Munawarhussain729/uniskin/pull/282):** acha o componente pelo nome de qualquer parte
 - **[slop-check](https://github.com/tisankanj/slop-check/pull/527):** entende textos do TOML e heredocs
 - **[KOMPAS-GCS](https://github.com/vishwagw/KOMPAS-GCS/pull/58):** pergunta e pousa o drone antes de fechar
 - **[healthchecks](https://github.com/dailydevops/healthchecks/pull/2607):** testa se as conexões são mesmo fechadas
+- **[uniskin](https://github.com/Munawarhussain729/uniskin/pull/259):** entende mais formatos de versão do Tailwind
+- **[uniskin](https://github.com/Munawarhussain729/uniskin/pull/282):** acha o componente pelo nome de qualquer parte
 - **[snapvault](https://github.com/bilalfarukozdemir/snapvault/pull/101):** texto puro mantém as quebras de linha
 - **[uztraffic](https://github.com/behruzbuilds/uztraffic/pull/91):** o GPS esquece a posição antiga ao parar
 - **[uztraffic](https://github.com/behruzbuilds/uztraffic/pull/92):** o servidor abre em Windows com codificação antiga
 - **[tabularis-cockroachdb-plugin](https://github.com/TabularisDB/tabularis-cockroachdb-plugin/pull/210):** recusa número grande demais para FLOAT8
 - **[redgreen](https://github.com/Munawarhussain729/redgreen/pull/85):** passa as opções de TLS do Docker adiante
+- **[dotnet-reuse](https://github.com/ForNeVeR/dotnet-reuse/pull/76):** não estraga arquivos que não são UTF-8
 - **[certops](https://github.com/mchittineni/certops/pull/104):** aceita nomes de domínio com aspas
 
 </details>
