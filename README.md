@@ -35,15 +35,15 @@ Cada fio de luz é um PR aceito, e o desenho se refaz sozinho quando entra mais 
 
 <!-- prs:inicio -->
 <details>
-<summary>Ver os 45 PRs aceitos</summary>
+<summary>Ver os 49 PRs aceitos</summary>
 
 - **[zapfast](https://github.com/crmne/zapfast/pull/1761):** não abre mais janela preta no Windows
 - **[zapfast](https://github.com/crmne/zapfast/pull/1762):** mantém a extensão ao renomear um anexo
 - **[pygraphistry](https://github.com/graphistry/pygraphistry/pull/3293):** criar índice não apaga o ID dos dados
 - **[Serein](https://github.com/ViceVerse-cz/Serein/pull/1692):** mídia escondida não muda mais o cursor
 - **[cifuse](https://github.com/brunnojob/cifuse/pull/103):** agrupa erros do GCC, do Clang e do linker
-- **[diff-diff](https://github.com/igerber/diff-diff/pull/1328):** poucos eventos só geram um aviso
 - **[bloodify](https://github.com/awesamarth/bloodify/pull/2):** o aleatório não perde mais parte da fila
+- **[diff-diff](https://github.com/igerber/diff-diff/pull/1328):** poucos eventos só geram um aviso
 - **[genhttp](https://github.com/genhttp/genhttp/pull/1037):** pastas de mesmo nome não se escondem
 - **[genhttp](https://github.com/genhttp/genhttp/pull/1038):** aceita GET que avisa que não traz corpo
 - **[genhttp](https://github.com/genhttp/genhttp/pull/1039):** serviços funcionam em apps Native AOT
@@ -62,6 +62,10 @@ Cada fio de luz é um PR aceito, e o desenho se refaz sozinho quando entra mais 
 - **[OpenNewsGrid](https://github.com/Aaqibhafeezkhan/OpenNewsGrid/pull/95):** trata datas de publicação inválidas
 - **[cereja](https://github.com/cereja-project/cereja/pull/378):** devolve a vaga quando o descarte falha
 - **[marmota](https://github.com/B3ella/marmota/pull/201):** copiar seção mantém texto igual ao título
+- **[marmota](https://github.com/B3ella/marmota/pull/211):** fix: match whole headings when looking for template subsections
+- **[marmota](https://github.com/B3ella/marmota/pull/212):** fix: copied sections keep their indentation
+- **[marmota](https://github.com/B3ella/marmota/pull/213):** fix: create missing parent directories of the config file
+- **[marmota](https://github.com/B3ella/marmota/pull/214):** fix: symlinking never deletes a file it did not create
 - **[kusto-cli](https://github.com/DamianEdwards/kusto-cli/pull/135):** Send usage telemetry when OTEL&#95;SDK&#95;DISABLED is set
 - **[koda](https://github.com/lijunzh/koda/pull/2411):** aceita arquivos com espaço no nome
 - **[koda](https://github.com/lijunzh/koda/pull/2415):** tenta de novo quando um site dá erro
