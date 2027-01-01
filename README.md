@@ -35,12 +35,13 @@ Cada fio de luz é um PR aceito, e o desenho se refaz sozinho quando entra mais 
 
 <!-- prs:inicio -->
 <details>
-<summary>Ver os 49 PRs aceitos</summary>
+<summary>Ver os 52 PRs aceitos</summary>
 
 - **[zapfast](https://github.com/crmne/zapfast/pull/1761):** não abre mais janela preta no Windows
 - **[zapfast](https://github.com/crmne/zapfast/pull/1762):** mantém a extensão ao renomear um anexo
 - **[pygraphistry](https://github.com/graphistry/pygraphistry/pull/3293):** criar índice não apaga o ID dos dados
 - **[Serein](https://github.com/ViceVerse-cz/Serein/pull/1692):** mídia escondida não muda mais o cursor
+- **[AsmResolver](https://github.com/Washi1337/AsmResolver/pull/826):** Fix contents of all but the first certificate in a PE file
 - **[cifuse](https://github.com/brunnojob/cifuse/pull/103):** agrupa erros do GCC, do Clang e do linker
 - **[bloodify](https://github.com/awesamarth/bloodify/pull/2):** o aleatório não perde mais parte da fila
 - **[diff-diff](https://github.com/igerber/diff-diff/pull/1328):** poucos eventos só geram um aviso
@@ -52,14 +53,16 @@ Cada fio de luz é um PR aceito, e o desenho se refaz sozinho quando entra mais 
 - **[SocketSweep](https://github.com/VishnuSrivatsava/SocketSweep/pull/335):** funciona sem acesso ao localStorage
 - **[SocketSweep](https://github.com/VishnuSrivatsava/SocketSweep/pull/341):** esconde o Salvar onde ele não funciona
 - **[nevi](https://github.com/anthonyamaro15/nevi/pull/585):** a dica só aparece na palavra certa
-- **[featrs](https://github.com/featrs/featrs/pull/796):** não altera mais os dados de entrada
 - **[puwbar](https://github.com/erikpuw/puwbar/pull/7):** instalação silenciosa avisa quando falha
+- **[featrs](https://github.com/featrs/featrs/pull/796):** não altera mais os dados de entrada
+- **[lector](https://github.com/heuwels/lector/pull/835):** corrige ditado em chinês e japonês por palavra
 - **[DoHabit](https://github.com/iNikAnn/DoHabit/pull/68):** tenta de novo quando a sincronização falha
 - **[puw&#95;notch](https://github.com/erikpuw/puw_notch/pull/9):** entende horários como 3pm
 - **[speasy](https://github.com/SciQLop/speasy/pull/471):** recusa expressões inválidas logo na criação
 - **[fastapi-agent-blueprint](https://github.com/Mr-DooSun/fastapi-agent-blueprint/pull/576):** tenta de novo quando o MySQL trava
-- **[Grid-Extreme-Risk-Toolkit-GERT](https://github.com/DresdenGman/Grid-Extreme-Risk-Toolkit-GERT-/pull/78):** estimativa que ainda não existe vira nula
+- **[kimun](https://github.com/lnds/kimun/pull/367):** fix(dups): skip duplicate detection when min-lines is zero
 - **[OpenNewsGrid](https://github.com/Aaqibhafeezkhan/OpenNewsGrid/pull/95):** trata datas de publicação inválidas
+- **[Grid-Extreme-Risk-Toolkit-GERT](https://github.com/DresdenGman/Grid-Extreme-Risk-Toolkit-GERT-/pull/78):** estimativa que ainda não existe vira nula
 - **[cereja](https://github.com/cereja-project/cereja/pull/378):** devolve a vaga quando o descarte falha
 - **[marmota](https://github.com/B3ella/marmota/pull/201):** copiar seção mantém texto igual ao título
 - **[marmota](https://github.com/B3ella/marmota/pull/211):** fix: match whole headings when looking for template subsections
@@ -72,9 +75,9 @@ Cada fio de luz é um PR aceito, e o desenho se refaz sozinho quando entra mais 
 - **[obyflow](https://github.com/Obyflow/obyflow/pull/239):** o servidor MCP só lê o banco
 - **[obyflow](https://github.com/Obyflow/obyflow/pull/241):** só grava o incidente quando foi pedido
 - **[hunch](https://github.com/lijunzh/hunch/pull/523):** extras de uma temporada não viram episódios
+- **[slop-check](https://github.com/tisankanj/slop-check/pull/527):** entende textos do TOML e heredocs
 - **[stem-splitter](https://github.com/hmcelik/stem-splitter/pull/56):** cada música guarda a própria mixagem
 - **[stem-splitter](https://github.com/hmcelik/stem-splitter/pull/58):** acha as músicas dentro das subpastas
-- **[slop-check](https://github.com/tisankanj/slop-check/pull/527):** entende textos do TOML e heredocs
 - **[KOMPAS-GCS](https://github.com/vishwagw/KOMPAS-GCS/pull/58):** pergunta e pousa o drone antes de fechar
 - **[healthchecks](https://github.com/dailydevops/healthchecks/pull/2607):** testa se as conexões são mesmo fechadas
 - **[uniskin](https://github.com/Munawarhussain729/uniskin/pull/259):** entende mais formatos de versão do Tailwind
